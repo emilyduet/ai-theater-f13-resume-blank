@@ -1,5 +1,9 @@
 # 二度就業履歷助理｜數位員工 Skill（AI 劇場 F13）
 
+**寫履歷 AI：把家務、照顧、理財經驗寫成工作經歷，幫二度就業找工作。**
+
+*AI resume assistant for people returning to work: turns household, caregiving and budgeting experience into honest work experience and compares it with a job post. (UI and sample data in Traditional Chinese.)*
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 我們先拍了 AI 劇場 F13《工作經歷：無》，再把片裡的 AI 員工，做成你自己的 AI 可以裝上的 Skill。
 
